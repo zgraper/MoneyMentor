@@ -1,0 +1,5 @@
+{
+  "name": "Money Mentor",
+  "description": "A personal financial coach that helps users track their budget, visualize progress, and make achievable money decisions. This MVP allows for manual income/expense entry, provides financial reports, and includes a basic AI Money Coach for simple advice.",
+  "requestFramePermissions": []
+}
